@@ -23,3 +23,17 @@ export interface Payment402Response {
   asset: string
   facilitators: FacilitatorQuote[]
 }
+
+export interface PermitSignature {
+  v: number
+  r: string
+  s: string
+  deadline: number
+  owner: string
+  value: string
+}
+
+export interface PayAndRequestOptions {
+  resourceUrl: string
+  permitSignature?: PermitSignature
+}

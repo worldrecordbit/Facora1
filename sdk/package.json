@@ -1,13 +1,20 @@
 {
   "name": "@facora/sdk",
   "version": "0.1.0",
-  "description": "A minimal TypeScript client for interacting with the Facora on BNB",
+  "description": "Client SDK for Facora x402 payments on BNB Chain",
   "main": "src/index.ts",
   "types": "src/index.ts",
   "scripts": {
     "build": "tsc"
   },
-  "keywords": ["facilitator", "payment", "402", "bnb", "eip-2612", "permit"],
-  "author": "Faco",
-  "license": "MIT"
+  "keywords": ["facora", "x402", "payments", "bnb-chain", "eip-2612", "permit"],
+  "author": "Facora",
+  "license": "MIT",
+  "peerDependencies": {
+    "ethers": "^6.8.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/worldrecordbit/Facora1"
+  }
 }
